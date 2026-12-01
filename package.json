@@ -1,0 +1,16 @@
+{
+  "name": "eldercare-360",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ElderCare 360 - Senior Citizen Emergency Support Full-Stack Application",
+  "scripts": {
+    "install:all": "npm --prefix server install && npm --prefix client install",
+    "seed": "npm --prefix server run seed",
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "dev": "concurrently -n API,WEB -c red,cyan \"npm --prefix server run dev\" \"npm --prefix client run dev\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
