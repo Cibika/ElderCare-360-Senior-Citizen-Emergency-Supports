@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/api/(.*)",
+      "destination": "https://eldercare-360-senior-citizen-emergency.onrender.com/api/$1"
+    }
+  ]
+}
